@@ -13,6 +13,18 @@
       "destination": "/BalticFoodCo/Lestena/index.html"
     },
     {
+      "source": "/BalticFoodCo/Pelmeni",
+      "destination": "/BalticFoodCo/Pelmeni/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Pelmeni/",
+      "destination": "/BalticFoodCo/Pelmeni/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Pelmeni/index.html",
+      "destination": "/BalticFoodCo/Pelmeni/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/"
     }
