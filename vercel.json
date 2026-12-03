@@ -1,6 +1,30 @@
 {
   "rewrites": [
     {
+      "source": "/BalticFoodCo/Planning/ProductOffering",
+      "destination": "/BalticFoodCo/Planning/ProductOffering/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductOffering/",
+      "destination": "/BalticFoodCo/Planning/ProductOffering/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductOffering/index.html",
+      "destination": "/BalticFoodCo/Planning/ProductOffering/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductCalculations",
+      "destination": "/BalticFoodCo/Planning/ProductCalculations/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductCalculations/",
+      "destination": "/BalticFoodCo/Planning/ProductCalculations/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductCalculations/index.html",
+      "destination": "/BalticFoodCo/Planning/ProductCalculations/index.html"
+    },
+    {
       "source": "/BalticFoodCo/Lestena",
       "destination": "/BalticFoodCo/Lestena/index.html"
     },
@@ -27,6 +51,23 @@
     {
       "source": "/(.*)",
       "destination": "/"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/BalticFoodCo/Planning/ProductCalculations",
+      "destination": "/BalticFoodCo/Planning/ProductOffering/",
+      "permanent": true
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductCalculations/",
+      "destination": "/BalticFoodCo/Planning/ProductOffering/",
+      "permanent": true
+    },
+    {
+      "source": "/BalticFoodCo/Planning/ProductCalculations/index.html",
+      "destination": "/BalticFoodCo/Planning/ProductOffering/",
+      "permanent": true
     }
   ]
 }
