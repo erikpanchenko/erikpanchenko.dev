@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/BalticFoodCo/Planning/PackagingDesignExamples",
+      "destination": "/BalticFoodCo/Planning/PackagingDesignExamples/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/PackagingDesignExamples/",
+      "destination": "/BalticFoodCo/Planning/PackagingDesignExamples/index.html"
+    },
+    {
+      "source": "/BalticFoodCo/Planning/PackagingDesignExamples/index.html",
+      "destination": "/BalticFoodCo/Planning/PackagingDesignExamples/index.html"
+    },
+    {
       "source": "/BalticFoodCo/Planning/ProductOffering",
       "destination": "/BalticFoodCo/Planning/ProductOffering/index.html"
     },

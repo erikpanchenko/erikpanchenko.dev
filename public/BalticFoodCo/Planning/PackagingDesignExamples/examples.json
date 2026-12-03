@@ -1,0 +1,581 @@
+{
+  "pelmeni": [
+    {
+      "title": "Pasteio · Fresh pasta packaging",
+      "source": "https://www.pasteio.com.au/fresh-pasta",
+      "remoteImage": "https://images.openai.com/static-rsc-4/Tjdg1ImQMDJTaY_etrULJBq0019Zir-F0WP0CTFfE1I3wzYCVw91oqaLqLwupsjPApIpr0zvg72BJPAz3I-Uw_8VjVTZMVwETPfxufpzdmpWL4bbfZv0WE1E9uCIX7u4IZAFFcv2I2VBPKDdmEqTcXHAHP4QzW33wXpvEH81vfW8Yt7G2vDuyiTUd-sGjsVP?purpose=fullsize",
+      "image": "images/pelmeni-01.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Ratimir: Meat Products Brand redesign :: Behance",
+      "source": "https://www.behance.net/gallery/195224167/Ratimir-Meat-Products-Brand-redesign",
+      "remoteImage": "https://images.openai.com/static-rsc-4/k-xRoreevj8J_bCmLWNbTT-0KPfMmjHVvseSFmpdUvd21EhIz4-N8eoRLfsNd3VLYO2sFmUmE0X-j-qGZfnBC9CSfG3TyhJi1SPFoaKCVIb6qyIxW2EO8IgBn6iYWLItgrKlA4_AnqBbrNQJC5QbAHZaTnJvzmZnFDfKPoHB6NWgKubPoWGyQ7CyZFKybPBY?purpose=fullsize",
+      "image": "images/pelmeni-02.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Xijiade | The Art of the Frozen Dumpling",
+      "source": "https://www.xijiade.com.au/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ybgL11WCdQbcW6BMV88IMLTDTY2T3mC7uzjzc97TzD6X4CUxBECz8vch7wt0YiKpIgEi-zB_LUAb-LosI22fzKqJnPqcFNZo8vmgHLfgsfrw5yAnyaMsuaaQdbN_stvMCvTGIIrH_7uuzybpMMGaa-7ZKkq78FHQ9R_yFgWSnVa31l_74E6djpgNVc-AvK62?purpose=fullsize",
+      "image": "images/pelmeni-03.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "TrySpree - Try Laoban Dumpling Frozen Dumplings For Free",
+      "source": "https://www.tryspree.com/products/24042-try-laoban-dumpling-frozen-dumplings-for-free",
+      "remoteImage": "https://images.openai.com/static-rsc-4/eJh_Iaexs93Kme_c4LTWzGXIc_cf2Ehy0ffJNimA0vpGXlCIk_bUrssCSpZgYbuTdSSWBDz-GwWaO_V5OxxdFG9_9w3HVitdbU26KOaSUP-WMjF3wiyCje74UYUtbz0WeRL3ObeWzdD8R_09M6TOGVJkhPCgwj_glFs4UUUW5Iqw-YlqY3K8PLksRCgpYpdC?purpose=fullsize",
+      "image": "images/pelmeni-04.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Homemade Pelmeni – Packaging Of The World",
+      "source": "https://packagingoftheworld.com/2021/08/homemade-pelmeni.html",
+      "remoteImage": "https://images.openai.com/static-rsc-4/_CZz3YFMHzANf2NjTMrr40Lu505c-b6g20tS1lDBoZlzee2-CSypnbKg8L56bkkwd-qYfcsba4oSYr-QIMClwFML3UTEFf7qEo6PrYhy7joiVDuXNzjKUkQsa365aT19YbCQ-fv1t-IhSMivbpRUGBnS2OFE9SXFo-cvZBwFnel4RdmOwHki3sks44M1gAQy?purpose=fullsize",
+      "image": "images/pelmeni-05.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Happy Dumplings – Packaging Of The World",
+      "source": "https://packagingoftheworld.com/2018/12/happy-dumplings.html",
+      "remoteImage": "https://images.openai.com/static-rsc-4/9mlnepDpSkdLzJFYdP740RG0ia65F6XIB2pfHTUeKDhXAZWMLJIM-2BPyKQyT7ZsAhnUFDPDptuPxtiy0SM2GpM8EGv3KdiOuG2WoTfCeSv3Ji3q6fNQsCMEu2RDaCirWRaBIFjTgoWTfbdcoGgmGZ6hOkFQEq8oNGF1ocREwGdbafKsijS4Y-lIhDjP8FGD?purpose=fullsize",
+      "image": "images/pelmeni-06.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Sam's Traditional Dumplings Pork 350g\n – Harigon Gourmet Foods",
+      "source": "https://harigon.com.au/products/sams-traditional-dumplings-pork-350g-351",
+      "remoteImage": "https://images.openai.com/static-rsc-4/4RUqMJ5twhwepQXUc8qvA3JQ5O_-kui0OXIuwR0PEzPR8vTYUt8VUgbnfKRePIY49xbEyB1_EgL6qcB_64ExVhwdVhJPXBScWVbcMfjAm4k7vytJMft_u5ygHL7xoWTmGVtDgLMzq4KNYAHpwXMdqlhpD2iyR7b7PfG9qqLEWfrnxXifbqLVH4GXrdE4JYEH?purpose=fullsize",
+      "image": "images/pelmeni-07.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Makey - manufacturer of frozen semi-finished products with homemade taste",
+      "source": "https://makey.com.ua/en",
+      "remoteImage": "https://images.openai.com/static-rsc-4/SI7W2bS2wo1XObSh9Sj7ljXZgmh9kOQLjSYa5baMZL1sqEcvKHstU-DEm-MfLgK0oSvkoop4Mohqgjm7Gfcoz8OAiwVdFD1_w_XzcBe7Hk6m2dIecW8hX63zCcKcQEa6IGJwLcYWn-G2nhXBLmX-jLPc52pfliAXT4lckqL5r581Ns09ozyyLOoBfKFG4Vxe?purpose=fullsize",
+      "image": "images/pelmeni-08.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Frozen Spaccio Ravioli (350g)\n– La Bottega di Terroni",
+      "source": "https://labottegaditerroni.com/products/frozen-ravioli",
+      "remoteImage": "https://images.openai.com/static-rsc-4/p21kKY2ZFG82VZW4wSfe81BqHazh67JaefSGE8i41OK5N_ObQ1JxUBWQc_ImT37QjIFMXnzgByWyDHQeEULkK4Ikkr8PphMrOL8JwLqp_R1mlgIYyOxY2OGlSLXAJIr7C5txz9dojg0T6Xb-QiS_0AnEKwPBJzQbIpHum91BfoFoq6erk4YsdTsv1YvvyBUG?purpose=fullsize",
+      "image": "images/pelmeni-09.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Гёдза замороженные с уткой - RYBAFAMILY",
+      "source": "https://rybafamily.ru/category/zamorozennye-produkty/gedza-zamorozennye-s-utkoj",
+      "remoteImage": "https://images.openai.com/static-rsc-4/t_BOEAqHUdL80AJzfADvCh_QXDmNVtKcSJNUhgWpUK5t2CRFpylfpJpejLaxbb7pYircMYaELjbkrPAN5gUN5_9I2DWlqEr8D6Imw3CueUA2pqlrA-clplV29zJbKvylyiHQzZK3_CxZoosx4Elmo6xCgEI2lBEL49_VDAbXm_Q_5WfxLz2YQO4wPfGudaO7?purpose=fullsize",
+      "image": "images/pelmeni-10.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "A Fresh Look at Magnit private label :: Behance",
+      "source": "https://www.behance.net/gallery/175145089/A-Fresh-Look-at-Magnit-private-label",
+      "remoteImage": "https://images.openai.com/static-rsc-4/Y7BXXeAtGpbL3iW3gMXXcEZyRFL9KLGhRty91KdSDlIR1o-UT1oyM9nDXLkwZkhbbrWUnk7cIvi_S3NDile9yHC4Lv9ntMW1oLhXFWbM1M1uHPhQV7bFMiOHh4PBE2xHkJ3MAUCjEz-G9QZOqm6rSJvdc6ztGyIIbpGXD_9RNpcxNpdL53ENbQs6EFzzLBfo?purpose=fullsize",
+      "image": "images/pelmeni-11.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Midi Modi Pelmeni Packaging Design by Serge Mashkevski on Dribbble",
+      "source": "https://dribbble.com/shots/20815897-midi-modi-pelmeni-packaging-design",
+      "remoteImage": "https://images.openai.com/static-rsc-4/UvjocIrHNPCjOg6_NwG687thAjFZuUFxTbdp198o5YhfvmHP6oa6xEznFdTU12IbPIxYdce4XW57naw29_vPHp3eaGymGL7kzqszUBprk1yX2yYIfsWdIiyFb5td6iUSPRsQlT6Azgghbb1l_AiFDiYaOTJeajTeI2wZjp920uGIbb6dR5BTsMo0AD0GiMKw?purpose=fullsize",
+      "image": "images/pelmeni-12.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Chicken Dumplings, 500g\n – milkup.co.id",
+      "source": "https://milkup.co.id/products/chicken-dumplings-500g",
+      "remoteImage": "https://images.openai.com/static-rsc-4/YOf2dMn0ERocI1WLQY3ZlSJBQpmYsLOWDXTlE4JDEQjVzAYJptsZUwjf1IvT53h82sUnVamjtBEQmxfFzEGY5ctgWqZ3szTPfB3dkr6LNMeZkkZBzxGhAT407RgfIAwIt4i7iaDErWydHilBMoEfIQSN2Y0tvs-JWqGRJmrKgyErdhRnaRf0xmT4HjPmOfkg?purpose=fullsize",
+      "image": "images/pelmeni-13.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Braised Shiitake and Pork Dumplings\n – House of Yee",
+      "source": "https://houseofyee.ca/products/braised-shiitake-and-pork-dumplings",
+      "remoteImage": "https://images.openai.com/static-rsc-4/n8dzf7eoPFztl-a7z-8cREmSvE6nTgOgpiFqvwyLvm07CE65HH1yiwtfmaZgS9CmsrjijKf_1g4uWYS-js7xGGtFLquyKPZaL0KETMp3FbxmjisvmGdgAqQhISVbX7eVLueNPRkkTFjzFF6sQ-bHgoZZUf0yW_pbFSgx5HrhLLbrF_vMiXQ-LMEA9aS8C93H?purpose=fullsize",
+      "image": "images/pelmeni-14.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Мираторг Пельмени",
+      "source": "https://www.designferma.com/miratorg2",
+      "remoteImage": "https://images.openai.com/static-rsc-4/zlWk0JcwSh0ziAxTFU0yQyf6vJUiuGgpJ32-i6NT7Jw0KKoAYphDzj_bwzVjjonN1U5Qmjh9paAAlYmvYO_nxBaNRkJirzOWG5RLXtnUxkuHkX3O0ZddAwECESFdCIlNVLWfW8KNd_WYErGO_Qjhd3LuR97hxWF-gEfc-XXcZbElnMtwb7a7UkvJ2_Er07ys?purpose=fullsize",
+      "image": "images/pelmeni-15.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Maxi Ravioli Tomate Mozzarella 500g | Pasta Romana | Tiefgekühlt\n",
+      "source": "https://frescoincasa.com/products/pasta-romana-maxi-ravioli-tomate-mozzarella-500g",
+      "remoteImage": "https://images.openai.com/static-rsc-4/DeyN8WTD4SHCRIVs29J4GvY0i-zQXWZvLTRRecN8arRQw3GjgRFAWe389n9qIgPl4ITd1n_jtl2INKGatQvcwDW9phDVaKWm5eckDZB27QaF3ATo6HGvJqVy2LSCnQbX2-Y-OjYtVo3VIxaGtckm-i1RO2lP4KIhfetlk_kNdlPeXwp16KzIgxUiD0ALAcin?purpose=fullsize",
+      "image": "images/pelmeni-16.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Пельмени «Сандуновские»",
+      "source": "https://ural.sanduny.ru/lavka/tproduct/137815312271-pelmeni-sandunovskie",
+      "remoteImage": "https://images.openai.com/static-rsc-4/hKRlgyGZxoUSzCXrBWPQoDfRpaX4TKS852ZRiaBEXsM425NXNTs5stXlp6yuGBd3RboTJGXyeOxlg5sgS1zXlaf6EEaAdo0OKB7fVcaRy1lHTG87yH6S3zkDtLKdAqwVmVL_76IYmfjuBYWr2ePRjQCXKyxbisAGs9IUJem4_eZ8QmxfAe8p2KaLBEdzbAsr?purpose=fullsize",
+      "image": "images/pelmeni-17.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Дизайн  для вкусных пельменей – кейс TR Design Lab",
+      "source": "https://workspace.ru/cases/dizayn-dlya-vkusnyh-pelmeney/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ndI9tFy-DqnGpTvyX6L0U3gOagxEvSHuKbxCjyz8bEGE1xp5cjeIGsnuw41HHo6vae-4360DUHrk8wjeNVXp6IrrFtteWgzZ3Qt-FxpTiP1VokJO2cHY0tVgHI3177uwqkjEmBsGarCBHMUn4whBYFcFpRLQi6llONiqfi3wp-sMXswwTJxoKEPgJ3be_iAW?purpose=fullsize",
+      "image": "images/pelmeni-18.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "PORK + CHIVE DUMPLINGS — Asian Food Republic - The Food Republic",
+      "source": "https://www.asianfoodrepublic.co.nz/pork-chive-dumplings",
+      "remoteImage": "https://images.openai.com/static-rsc-4/wHqLv7u7kDe6P_OJJ4CGvo-EGPew4gkjJ1aOEzMKEuuYaYqnujqqQvwpXxk87AFGDWjA5iIlcMlg2_1jB5tm8a3Ak9Mzf8D1QN69v-4caApCZEoH9FHI-VQtNMBUl2wZOGhC3TIIhDbrmmFFUPkL8vNLD9Ip_for1rHuosDMI3AYSezFIjzzHTxxFeC67aLa?purpose=fullsize",
+      "image": "images/pelmeni-19.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Garnelen, Hühnchen, Schweinefleisch Dumplings - 3er Bundle\n– Mary Kwong",
+      "source": "https://marykwong.de/products/garnelen-huhnchen-schweinefleisch-dumplings-3er-bundle",
+      "remoteImage": "https://images.openai.com/static-rsc-4/75iV5hwSZ7VW8N1cBq1-_03fhqjgC_pS8ww-jXg24ldikTW4a2MfW5IAyXabjMo4FNkJhlIh6Ug3R9SXkybQsTxYJfS4CqhGc2QCVOoJ4apIuyr3T9OveYxPaoErL78A00910lMdrDJP-qFttP_C_YqzDDYRgJWkfAwDpvP8uUQcyEs8G2mnX_DEIBDVni_t?purpose=fullsize",
+      "image": "images/pelmeni-20.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Chef-Quality Foods from our Frozen Department | Heinen's Grocery Store",
+      "source": "https://www.heinens.com/stories/chef-quality-foods-from-our-frozen-department/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/lHwqbhk9s5NgCC3-BsMyv68r5Cb8S4dn_nL7mRmBpUNYL55k9qg_W9Y9BXfqyAuCkxA451ERzWFviKsUuBZxGqPyhVAI1PUvpbPtn_TOwfqdtWJLh7KvPg-XJteArNoCKG8uQpgvzn_qaWujMt-isnNZl7bI8ovBFX8AUv5bJETfIfpH9CW_2_4JifPWxEVu?purpose=fullsize",
+      "image": "images/pelmeni-21.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "ТМ \"СЫТЫЕ КОЛОБКИ\" Пельмени :: Behance",
+      "source": "https://www.behance.net/gallery/207053679/tm-sytye-kolobki-pelmeni",
+      "remoteImage": "https://images.openai.com/static-rsc-4/jYsXZMR3bb9q6B-qtsVh-H_CkhCgRDeWRQN8uV2sxNW9ng6TpmZLs2dygnjeogKWmmrQX021VBhhlQXHQX25g8ok2ZT5vu2XCqHoMbu0p7-sm7xZekv7v1_hAhPXUVgx7RU3O2iHsOybzS7dKb32MnffKgEm_ClOJnjqA38nc6XufVmTZAfBkiMh5IEmeUOF?purpose=fullsize",
+      "image": "images/pelmeni-22.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Nicola’s Ravioli (24 pieces) | Bizalion's Fine Food",
+      "source": "https://bizalions-fine-food.square.site/product/nicola-s-ravioli-24-pieces-/641",
+      "remoteImage": "https://images.openai.com/static-rsc-4/wIn9QxOL-sKz7WYXYhWyqUmcR9NsQQxLymnNQXbL7i9Ox6vzLfMxcrebHWt6ryR8s2sOQe4p4u0HS7TyjVo0WKyrbRK4Q5zmc5peKSGBtSMDqGXlwmgja9-isYIR1HM8R4BYS1oLOdUc1-EG8yJymY8zpIZfrGnKsHqJcYnLdqkQvGpVm0GXSj_0fqLUOV7E?purpose=fullsize",
+      "image": "images/pelmeni-23.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Rask middag med Jacobs Utvalgte | MENY",
+      "source": "https://meny.no/middag/rask-middag-med-jacobs-utvalgte",
+      "remoteImage": "https://images.openai.com/static-rsc-4/yGm4r1vOLk_wW2qwCCw7bxKJuGqvH9fm8kXcbzEdtqmGio63HYf3EtVzNdOCBFF82ONX43EBh2RTyZASWgObipO0m7yxx9a5CCJ0usRc7PHBcRtRF41Lon8Iy9t9YOLTh9WzJgcdcoUHs7SYxe_q5s2h8d54YJsO4EuWV1odMcPuI6aJlF0KIDlnNHgCS1yY?purpose=fullsize",
+      "image": "images/pelmeni-24.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Dovgan",
+      "note": "Dovgan: Köstlichkeiten aus Osteuropa",
+      "remoteImage": "https://images.openai.com/static-rsc-4/6yvXmTgY4uRVOR5t4S6dIBaZ-WhmqITYBpvJl18p_srJ6ncHtU61fRQnJGv83xygpwOhqEpezbYvo2M2LMLOLmQSZjD6rZdxCbDbYuDtZkiZGU2udXWZnzcVFyYSqLhkcTty7SM7ewXDpTlZhGDN4nuYYSJU-3gEfOwXY0c_zGQ?purpose=inline",
+      "image": "images/competitor-01.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Taschki",
+      "note": "Taschki Pelmeni Rind & Schwein | Tiefkühl Osteuropäische Gerichte | HIT",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ICPxQu3kolJr7hkjaRgyzFPVhgTDtKI3xtsRVaq8xrw4riETjYIYcbapf7w_6HaZBLflsTkEEk-150uQAsrynap72rkfdxK14P4TpHTy23NWRRvpR99GDID9EaK3OiMHP9k2GV79xhdZhZc-BYFk93erdJ2u4w-_qEmhUxKmBZc?purpose=inline",
+      "image": "images/competitor-02.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Meteliza",
+      "note": "Meteliza Pelmeni with Pork and Beef Filling, 750g\n – Baltic Supermart",
+      "remoteImage": "https://images.openai.com/static-rsc-4/9nChCJHw92ajNlL5-dZsMY4JxkZLf56tj753IkEW7zx3z7iiafEtZp4lB36Oav5GF1hngSNFvMWXJcMSpRtxA9Ln-OlGs_EVc5c5G2KqvfS9mLltUkjSSa-bnnEMiN6PLCwFUvGVzO6PVD_QWQ9veWuCNYKrQuMgarPeZcZKNr8?purpose=inline",
+      "image": "images/competitor-03.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Lackmann",
+      "note": "Lackmann online bestellen | Posylka.de",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ZYKcKN1LALS9jIfUknGf0aMSuB_RIfXECQT8uON0GWLzpNiHrS6Cd9DoxuJJ8Fbyw8QZJc04Z3SG5huoGHBs36xK7ZOviVuL-MerJ0fpncFy-WHKy-gSRB9EZpfsYFpmEJqardls2tOgJKCtoqExr_Yrkps44bf2I87t4kCghss?purpose=inline",
+      "image": "images/competitor-04.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Germes",
+      "note": "Pelmeni, Teigtaschen - Classic XXL, mit Schweinefleisch- und Rindfleischfüllung, Germes, 1 kg | Posylka.de",
+      "remoteImage": "https://images.openai.com/static-rsc-4/_X8KHsrz31L7Wo0ewB2Gg4xDl_9wgGHYWPzanI2f3tQKDlQNx97_ap55ad01lbe9ob2qkFXxmigYJ3C5AJ1f0iTtG9st_Y1zBDU0K0YfZVxAHlgMASQKPM5aiZiZV_HXOfanP_nCPlXuDKNZxP_A9P8pzvlf-TeRKhe5Ff2P3-M?purpose=inline",
+      "image": "images/competitor-05.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Retro",
+      "note": "Pelmeni, Teigtaschen - Retro, mit Schweinefleisch- und Rindfleischfüllung, Germes, 1 kg | Posylka.de",
+      "remoteImage": "https://images.openai.com/static-rsc-4/YzcSJCkd8dsn0qV_PEhoUcSgb0_-Wq6dQsKJU27zdAotyMDO3Qgmct05pw9F3-wGqu2B5bPPLQerZK59DX1gH44ElDnhnIMnj6nENeX4BrXpksysn9U2yBI8pIXXZOoN9flM4slz9Np7RYLfmsXU_4_jspjJ67S08Y7wb8GRIXg?purpose=inline",
+      "image": "images/competitor-06.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Berger",
+      "note": "Pelmeni, Teigtaschen - Moskowskie, mit Schwein-Rindfleisch, Berger, 900 g | Posylka.de",
+      "remoteImage": "https://images.openai.com/static-rsc-4/EAbYI3f_m_XiuB-XNY7dk8lg9hMB8sFk8NE0HXg4cnsx8rLRIlAuZtpQlYMSSlvjrZGxTrMUtLxW-ZiuhDJ-QW8dyPvLHs03_WwrrJYH71Md0sr5tobv6_KQn4wLEEos2rIfDZk4w5BaKKLMlzZJO-USQ9fQgth6le3KENI4qkc?purpose=inline",
+      "image": "images/competitor-07.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Dymow",
+      "note": "Dymow Domaschnie Pelmeni - die zartesten (750g) | KLIVER Stuttgart",
+      "remoteImage": "https://images.openai.com/static-rsc-4/y8yoNMAPD3_P9zatqmJMSiUFjv61ZtWdNCsnbALGQYxuqmo_OvAYoqr0wdD_Y2SEM-lUzev55LNhOAEOvhhlpBvWuPaM_L_hVt4BJ22NQoBhGmkauJ3JwlsrbsNir1gk5lsqm-b7rgnhLydev5MvyEBLvV-JQJoms_3jOgAESuA?purpose=inline",
+      "image": "images/competitor-08.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Katjuscha",
+      "note": "Pelmeni Sibirskije",
+      "remoteImage": "https://images.openai.com/static-rsc-4/6S-yGigt7zhzMa11SFOBpY1-YdMIKaEWU5gWPZmKqvq_h7JXP5CV4zkYRYkujHBm1cTKKDM13FP2_EPfxH7-NnxPXNPOeW197xrGYitARAufzLYYPW9HBqQzbkbWbljBfxMDduQMMDC-aLgGzvlMmYK0qsFSPgkJrTf3-D-Xla4?purpose=inline",
+      "image": "images/competitor-09.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Levada",
+      "note": "Пельмені «ФІРМОВІ» з яловичиною та свининою 400г - Levada",
+      "remoteImage": "https://images.openai.com/static-rsc-4/JQopGvq5e3EOyGQrtjQ80QFYf0OOBjSBeit2zA4DQPztf3tjkDrVSD-0j8idx1z9sz83jo8KJqPUOEgiwjvUYveDolr8pMoKHNhkrSK01sZK2pio32gs7kZnnAN9hCwVCEXtY4UK8JPtoENj6O69E4uIYpCHONB5qaazeUd8L6w?purpose=inline",
+      "image": "images/competitor-10.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Sibirjak",
+      "note": "Pelmeni de Sibérie \"Sibirjak\" au porc/boeuf 1kg - Surgelés/Pelmeni/Vareniki - magasin-russe-paris",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ErshRne28pQOpXqkw-tKanBMwJkR_cxUkz9W99LJOBd_epbYejpBZf7qT8RqLxYG2kE8Q_-f-f_FNvek9odHkw0zxOrSH_dk2WSgwAhnSGLshafqV48-Ilhhr7LPcBx_FmWfK9CadFRdOov3AI2YEdAXtoFzEtSEZgFOdINfOqo?purpose=inline",
+      "image": "images/competitor-11.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "MirBio",
+      "note": "❄️ MiR.BiO Pelmeni Bio-Teigtaschen mit Rindfleisch, 400 g | BIO COMPANY Yorckstraße | Wolt",
+      "remoteImage": "https://images.openai.com/static-rsc-4/zA8F1JPeJFPdu5JfMb_9hmVyCMEgwKw6wZU2GgIsLOIDnrZiV9xkq1W4G6EItFjYbYlCG1BONuMTdH0r6_dD8DJL9OeAK6epUfxxIdva0xdSa8Aoi18tXrHaMBnCMgcMeBw9uO_XGGnsB9kRfpSpqjALSD5kK03xvEbYK_Gtzfc?purpose=inline",
+      "image": "images/competitor-12.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "s’Drusjami",
+      "note": "Пельмени - С друзьями, с начинкой мяса телятины и свинины, 900 г | Posylka.de",
+      "remoteImage": "https://images.openai.com/static-rsc-4/JosggNMwD1rvltdc-uxl2BLr_l1bemm0oYPxZPO43w4mRsRT6cwXkp1IPeQX_33GHlZ4ugLBiLfft925d9x7C7a_9h46TM99MkNW_4_NRkSCGZ3_hdPLO3WgaoEeJktGDL3j-VqP3ggJDFWhwlOUfoZlKJWvpVCgUfJ8imffyYs?purpose=inline",
+      "image": "images/competitor-13.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Kuhnja Narodov",
+      "note": "Teigtaschen mit Fleischfüllung \"Chinkali\" | Mix Markt",
+      "remoteImage": "https://images.openai.com/static-rsc-4/PqON6abFS46kaXZTuEklyKHKXE-PUWQQ9rVkINoDPMhhrmvGdtyGkH3av9RJJzlxM-Ppwti8VzjE_P-Aj4oOzFpiVB_T1mt561N4a5NVxIVu-opffYGxWhzcgj6n8S2DfaVY0do40kfv9Q5NwjkLhTrNIzO65Wn26I6iTTsxBCE?purpose=inline",
+      "image": "images/competitor-14.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Barin",
+      "note": "BARIN set: 3 x PELMENI Elita pasta dumplings with pork and young bull meat, 3kg purchase online",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ikYlYTEq_xh0TMl-HzdV92QDHdBjgyvmRRCbUi3XlGTCsf-zEmT7i31UPMntD6LJJQkL5XQqZiN-ConsSHhb5Rs-S39A7-Wa-lk0e06qP8fq3fXEzxOTPRLV15L1-SIRuVpOFt_LC28Q5V9YqSUbFRQ-4fkTfSahwqj1ueW5Y70?purpose=inline",
+      "image": "images/competitor-15.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Elena",
+      "note": "Pelmeni, Teigtaschen - Wladimirskie,  mit Schweine-, Rind- und Putenfleisch, Elena, 750 g | Posylka.de",
+      "remoteImage": "https://images.openai.com/static-rsc-4/-iruIQD0zM941BYJYV9kB6t28t8e4m-ehxGbUQiQOOLdIvEvrRoJWLyv6EcUBAyrSGRnVJRscjNqGf8ubHyOM5O1XP27ThNI2hVoFWX8y5xT5BPSmKfYD31YTcBislAZDdRw8Ao3-I0fdom3cFfP48_AvHsmeor120IXGuAVI_I?purpose=inline",
+      "image": "images/competitor-16.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Pel-Mini",
+      "note": "Pel-Mini \"Krokha\" de porco e bovino 900 g",
+      "remoteImage": "https://images.openai.com/static-rsc-4/3dsUYGCrcCMYemKFMFZE3wRQAgd1rZCKqST2eic42q4bJn19H9oM9pICGRBzrDdBpm-XfW5ebbBrORbS6qGZgarRzPGr754qnIdNS99JBuCiDZ4VloDbho-8fVsJx77bL_5bu5pW8wgGI7atblAWzZBILKtyKwSOeJS_lcBGVRU?purpose=inline",
+      "image": "images/competitor-17.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "direct",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "DA",
+      "note": "Marke DA | Mixmarkt",
+      "remoteImage": "https://images.openai.com/static-rsc-4/vHNS9js276Lh0_H8t8Og82aNEIjfyvD7ExyXIXF65ZHBphcU7iuY-68WqOx_cGjjDsg6B_0lpwRkVoPwljpPOIQruAdxxGrnOFU-gnC2XQ628dcA-LOIC49I6BfNGGHE50Rq9L_pVjji0hvPYdY20Q4AJpjaoxxb0eXtGzJP8AM?purpose=inline",
+      "image": "images/competitor-18.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Frostix",
+      "note": "Über uns – Frostix Geschichte & Mission | Frostix",
+      "remoteImage": "https://images.openai.com/static-rsc-4/z8FaERWcq9BWdndV-HNCgh4LhtRhcfFI5Sc9yGYueHopgFQ5CaP4pVPUv1fCXpwMlGC9LUB57s9DMkc_A8GYOoAtbR2Rsicyu0cDZeb7cFXF8ySXH4NYmSbfh-NUCTmOKN4lPFP0VotiJqJcKEsPxjFa8uiDpn-ISx_ZnfdMKH0?purpose=inline",
+      "image": "images/competitor-19.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Dawaj Dawaj",
+      "note": "Dawaj-Dawaj Pelmenihaus - Essen online bestellen in Dresden",
+      "remoteImage": "https://images.openai.com/static-rsc-4/bjS7Vd8dzdf3wq1vPpeb54YlZtmKh6pQSPSjedRZDi6bKTGs8REHEtxNQ-A6ICgrO6K4wfOZOB78tNrLP_lxVbhokr0iabibNoyJ43-GZcER8bYAwKIYBpSZPm8nq7MkQ1x-WQ1mg_uH5FZ_UPdzEZyfEfM8RFtBU6c1BhrVvCQ?purpose=inline",
+      "image": "images/competitor-20.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "SUMKA’S Kitchen",
+      "note": "SUMKA Pelmeni",
+      "remoteImage": "https://images.openai.com/static-rsc-4/SLER4sB2szxhepta39mOTlHWyqdmbTMrA29v3vT_oTw_b83rKdOxdWV8yg8SBmY_TNquIxeCQ6JKOC0p9il2zwL10wp0XxF-23BCsgUnvnM_2WhsgzFzeC8dP7KOQ3ROGPB5O8tQ14E2_pWtUVYF04If3YAoIeuBMzn878nD7yA?purpose=inline",
+      "image": "images/competitor-21.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "PelmeniBerlin",
+      "note": "Entdecken Sie die Vielfalt von Pelmeni und Wareniki bei Pelmeni Berlin\n",
+      "remoteImage": "https://images.openai.com/static-rsc-4/IQmgkJpJsE9nN6jf842cEipoDF7BVhtsBy_ajJF6tjOpNIirvodrBII8SFnWos6fd3idkzwkfdULs4M3BpUg1yBVzEKxI8uwHh1IGQoDUXb56XwW1L2H-vKwIoXHkdkjvOPqWMJ3zQl6UxVzjXR0wEPit8AMmE2ChMiKhuOGVLs?purpose=inline",
+      "image": "images/competitor-22.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Ostertag",
+      "note": "Pelmeni Sibirskie",
+      "remoteImage": "https://images.openai.com/static-rsc-4/1rt1anZyEVHIYe56fjU5F1FtGWhnpqgSozXawbiF46HSiOLr4xhBE_GwB_NIAbENtcDUWanxPpQAkriDkN3x3I2OFlCWrJR7OcvGKhrgeb0ri2AePkh1NK28kwF-OhcC2Ur2xV5zYZnuchPT6V9HTb0MZMKAvx-FZC74FX7L0ww?purpose=inline",
+      "image": "images/competitor-23.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Veselka · vareniki reference",
+      "note": "Wareniki, Teigtaschen mit Kartoffelfüllung und Zwiebeln, Veselka, 700 g | Posylka.de · The original response labelled this Okay!; the pictured package is Veselka.",
+      "remoteImage": "https://images.openai.com/static-rsc-4/ExSCJBqPQbuLHe80e24FORHNmTMIs3Y8iOAQhPUXH8BAWYS1d_yOXNR_acmRlAHkuXZ113uByf1P0dsMsFSt9YpmYqNJyp64NJhLnA-kN_6kuGBRd2qk2FUqRkm17Q8tm4vtYz2uSNf4A2vlcm0z_mB5LDApJZ6OqNeQq0lk8sI?purpose=inline",
+      "image": "images/competitor-24.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Bürger",
+      "note": "Bürger Maultaschen Our best",
+      "remoteImage": "https://images.openai.com/static-rsc-4/86h-RBJoYIwaY-qagJBapmr9zmTQQ03KohgMDIb0RvKQQIz_tg2k9l4jp3DwbBAY-7a2GIZXA9DtWe-tdwMdH2H2bBrUPV_MQPhzP4nRTpYwLYvs6h0atrgo03VDzgPqOQ3clAtWY98YKKJHcyKoNZD2fPxp2iCWkkihd71-W-o?purpose=inline",
+      "image": "images/competitor-25.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Bibigo",
+      "note": "CJ 'bibigo' spreads Korean food through PGA TOUR tournaments",
+      "remoteImage": "https://images.openai.com/static-rsc-4/YxlJjBReablsGbgWaNicAG-URxOfMrD9_65FNin6bRexTwY-zLE_9TguC1ENtqwKokmWQcz8IJ3YH75WB9VoE5fXtdO2oboDyRPBbLf-DKav-vGfACRdTC1TDmFeNPPqg6jkuanZBtR7AQuAhzCjht0N1X3ZTd9gS8WsYH5tH9U?purpose=inline",
+      "image": "images/competitor-26.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "Ajinomoto",
+      "note": "Ajinomoto Gyoza poulet reserveren | Albert Heijn",
+      "remoteImage": "https://images.openai.com/static-rsc-4/199BcgRXYUgrCH7tocmzYWrTvoP8WlEVUqYtIlK8BIZ7Ckq7Yi2DpKr163CNoZKe8V55iG6z14_DJ_FQAXqqBgmFa5bRoYgQzPmyOYpv-sv2-rf6_vNaBgP585dBGE4niQhXTLpGcTPC-ksyHNB083Yljs902WDu09iartezFFU?purpose=inline",
+      "image": "images/competitor-27.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    },
+    {
+      "title": "REWE Feine Welt",
+      "note": "REWE Markt Berlin / Prenzlauer Berg - Schönhauser Allee 36-39",
+      "remoteImage": "https://images.openai.com/static-rsc-4/NfkT0FNdE-OhT-2xinS4I8882mO2XaBmloqgAwODBdREU_gel4Oo6gvWhBvvtEXX0WZAJKaiIgoSo2zxjDaNrkTj0HZZbLbeWGUKOzwWfpEcYN1WIIOGBQMXO7de3XanUbNxABOj7ADo3tGfGG8v72X49NjP-dNmtXjmEz4aLFE?purpose=inline",
+      "image": "images/competitor-28.jpg",
+      "source": "https://chatgpt.com/s/t_6b117941803081919d58039e58a68778",
+      "section": "specialist",
+      "sourceLabel": "View reference response"
+    }
+  ],
+  "seafood": [
+    {
+      "title": "Brand Identity for Marativa | Sustainable Seafood — Matt Romo | Identity Designer & Art Director for Modern Brands",
+      "source": "https://www.mattromo.com/marativa",
+      "remoteImage": "https://images.openai.com/static-rsc-4/hewLoZtd-GZKSG3UJ_XnZLsn3o6iEuhcMMs2jPa8xB3JdxyliMOJsn-Av5X81F9h1CkAn93bHedAOCwfbW4-mcXsg9WEAf8BgnYw3k9V8pAYC_v_3-tDE4jGoLr0ngWZhuPtVhVCjZy0vYsnuxJGC92xmqF_Eja9PG1Le7WEVJisgVt3GsskPuaIMMcVqIeT?purpose=fullsize",
+      "image": "images/seafood-01.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Frozen Mahi Mahi Fillets - Line Caught Wild Fish for Chefs",
+      "source": "https://www.fresh-frozenseafood.com/sale-54569926-line-caught-frozen-mahi-mahi-frozen-mahi-mahi-fillets-contains-fish-ideal-for-culinary-professionals.html",
+      "remoteImage": "https://images.openai.com/static-rsc-4/BTsTLd1GlhCP_YQkHx7O3ChPtBr4n_5hhz-Bawy0mU6d4HXtHh7Z00CObjFc3q1o9oW0IBqoiDbER_p5drzVOZkBIClwIFp4AsfZifI6XGuPQBBmayueOHsR4vlQYa1PNuY34WrQd27MrX7Qq6IqTM4GtWGjm6XtkMAYTEctvNBVBIaCyhzANKPgoOjkEL7S?purpose=fullsize",
+      "image": "images/seafood-02.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Cooperativa Leyes de Reforma — Mariscos de Baja California | Abulón, Langosta, Pulpo",
+      "source": "https://coopleyesdereforma.com/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/PNB6TUaVKbLEJWRBGaaIWDQs5DYh6C46tg_cQFP_ZQEW1Ys1N5JtCaULFmvjWfOIvjP4amSMefxX6WRBetTpa_0NblByDOGsJftLO6YPFokEK5y-VU5bzIw2nAtn8ZurroYvW7wAbjINRGJqd5CZF0cDIj_NzyjxMFvT_hCiXcXw7_-SwdPKxvtBCh7LmPRn?purpose=fullsize",
+      "image": "images/seafood-03.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Palmarès SIAL Innovations 2024\t\t\t- BEST OF BIO",
+      "source": "https://www.best-of-bio.fr/magazine/11-actualites-marche/719-palmares-sial-innovations-2024",
+      "remoteImage": "https://images.openai.com/static-rsc-4/heM_kBKwzn50ru-IjJx_fiHG5_lWIhqPXEIOpg1ybCzm2cmWo2_9zSbCxgcdcBJ2oU9PaTnsnqQgstG3YJy7KccJgu-k3McaIEdAyh3m4SCV3W-HkMvEtNzLCvp_T3MjISk79AQzBhhJXG44IRHNeA9Pr-r7lb6hRTxLwlxrfc50sBwiQ71_rBP0Ga6c8uvn?purpose=fullsize",
+      "image": "images/seafood-04.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Seafood-Vielfalt für den Supermarkt: Tiefkühl-Garnelen & Meeresfrüchte",
+      "source": "https://www.deutschesee.de/geschaeftskunden/leh-selbstbedienung/sortimente/sb-tiefkuehl-garnelen-meeresfruechte/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/Kaq6vYxsYdBE2YS27xP4wsgsks1Spe9OzbRisVXaVJ8undDxRQDVfp2ldYjmLfQf7N3JHpe79fgyo-aWIOtHZV3xZDthALT-7oUCLblhwVI_hMa8i-XkaRT5cty67Xm1U4VP2ugFllLqlNPUoNgTTpZ_sJyluIxN237W91l_pzhlpLczbIEySg1rkhe8_po5?purpose=fullsize",
+      "image": "images/seafood-05.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Abad Fisheries — thought blurb",
+      "source": "https://www.thoughtblurb.in/work/abad-fisheries",
+      "remoteImage": "https://images.openai.com/static-rsc-4/d3NoXUBRV29Bwgka_8j80HrzJ62_mgG65jOfkZMhSDsfSH6rZyLG79HQ4mLiA40ZUz1_lH4dtGFDEc3JzNSJlFJL0WABfURE-OevRdyEHbSn0daOXh6RL16LItlU0yXfPpou1kNezbP3pdHm-XxifdxK5u60DakP7YsVdXlT0A0wMk-R77n7a8R9KJMXPcjU?purpose=fullsize",
+      "image": "images/seafood-06.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Camarón chico Del Pacifico congelado pelado y desvenado pesca sustentable 454 g | Walmart en línea",
+      "source": "https://www.walmart.com.mx/ip/camaron-chico-del-pacifico-congelado-pelado-y-desvenado-pesca-sustentable-454-g/00750302610222",
+      "remoteImage": "https://images.openai.com/static-rsc-4/prI4_ZSv89b8-Oms4TSiHfBp6gMJ70y5KUNSd6etydseEJ6NIlnKyhCojBGqmYhuA1UAagJIj1c_moVPQPQpijL2Mxg8uXJJcOJVMA1kx9swsvOe3dkmO5oiGjB-or4NqafYHc1C24FA4B0oz39ZnpXOfrq6OehBPMIFY2v1PJddxcMBaRHLcGEbcAqIa4_5?purpose=fullsize",
+      "image": "images/seafood-07.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Tuna Belly Premium 10kg\n – 818 Oceans' Harvest",
+      "source": "https://818ftphl.com/products/1-box-tuna-belly",
+      "remoteImage": "https://images.openai.com/static-rsc-4/AHfxQDsj3h3NuFjM964Vst5O8stmYbPSTym30iNoIqEiUddLPin-r7HanVhEzupiO-Fs0W7hVnYU2Zat-NPgb-X1DpTc6CfCh8hXr0gb0HSkShGLPnlsVe9BEBVX617GpBNBQeiickpDX3mLGxWhPkH-ZbRg2LSNOfNVsT_q8OhyoxAnW8Ea-VGdFZ-sumEq?purpose=fullsize",
+      "image": "images/seafood-08.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Regionale Garnelen bestellen",
+      "source": "https://www.deutschesee.de/shop/meeresfruechte/garnelen/regionale-garnelen/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/dpdRE7cYb3SLNsCocwlTqWbynHVNRNOxwVR9VyLAkz_amLTiipFj3WqBApWfstYS6vY-9oN3HdPzZCIPq4fD_OU5mi9SmQAC5CEFSLgxjCfkiyTGcis6J0e966LSTMk5U2uDVJJCJnHS0cH3aRUtgKN5Wsy-H5KB67IJYm3K3jquais1e6Kj6h6rcgx-7QEn?purpose=fullsize",
+      "image": "images/seafood-09.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "冷凍食品専用ラベルシール、マイナスの低温でも剥がれにくい  紙の専門店《公式》松本洋紙店",
+      "source": "https://www.moriichi-net.co.jp/c/cat301",
+      "remoteImage": "https://images.openai.com/static-rsc-4/pLltT6UHSwfdhIdpe4G28xkcY07U9EBhady90CIGW2UhYKaVsgKDPQKJacstEqdhwSyDfSrZSMYGgNSNZ4zhHOmDY2KTncg3bAUr0ODiO09m9ftA2cAgN-TNb2aqGpM1BBZVurSOiAz4pJTCW6Fl4DOs4BM9FHYpOJx1NPvVh54XDwe5UK3rJoYPM9V12A_r?purpose=fullsize",
+      "image": "images/seafood-10.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Canadian Walleye",
+      "source": "https://wixterseafood.com/products/canadian-walleye",
+      "remoteImage": "https://images.openai.com/static-rsc-4/lBGQjftu_7zlYhDt335HEsIK6xWwS8H5tuYcmCtxL4TLlyEUVxu0t8dB985RnJ0YV0Q3qzgJW_HYSGIw8kxRCwLFNUoM9xK53HLcU8SukiSjXyV5z9AY5NuhoGMf5GwkK37xI-k5vyPoY3acZ0voOgXZZAtBm67cEPNx1ltr1OoL-4fMTHJGzK3nxC_Q_J5_?purpose=fullsize",
+      "image": "images/seafood-11.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Lingcod Portions – GoodFish Seafood",
+      "source": "https://goodfish.co/products/lingcod",
+      "remoteImage": "https://images.openai.com/static-rsc-4/jDkxZW_qCKk3pc4hJ_OypYbPqB9wbF_lHYlW5mZVHDlAS1NtDHmu0HGsld0yZxElPbtA66Q2Fsm4zmZAyNiHaQXddzC4MJ7XMRlQLjZXAnDktorxfgpVI8pE_JIghsCjhFA6n0eJjHu1ZYplyRBbaMBXqAj56DMtncYs5yZg_sj7iRdEUqknRYto9UvowKGW?purpose=fullsize",
+      "image": "images/seafood-12.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Thanopoulos<!-- --> | <!-- -->Followfish γαρίδες κατεψυγμένες καθαρισμένες 256g",
+      "source": "https://www.thanopoulos.gr/products/katepsugmena-trofima/psaria-thalassina/followfish-garides-katepsugmenes-katharismenes-256g-66977b51534ed70002a7fe9f/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/4GsYB2Vn5hyNfemgEYDmmFlRsji8ixYo5KbtWqsUK94NUVqsX_TlOCVPzF4cJhAsG-p2VU_biU2mcdAd2NiqnS9FLDPKiEu765tnWnaYJWpGvwCJ3sBghnWvXk1TMOuYPmzQsWT17Vn7lGp4wdUqUBuvvJMq4l2OoiaT26GufuYFfD0h71g5sZLUfMJfPPBU?purpose=fullsize",
+      "image": "images/seafood-13.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Waitrose No.1 Frozen Raw Organic Madagascan Tiger Prawns 215G - Spinneys United Arab Emirates",
+      "source": "https://www.spinneys.com/en-ae/catalogue/waitrose-no1-frozen-raw-organic-madagascan-tiger-prawns-215g_47499/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/7URN0ndryUG7OEEvQyM-IH6h4F7S33GBkgLm0l69M2KJj2usF1J14xkX9U75F7Fvw7JQrls5V2bNvk6Tv_fx2j4SQqUpMJHpkqoTPszjpR69fmv2Fb5oVi-pBif7fvc7OiyeHITqnk7l0-uToIMDmODbz-Tj7PZ9KpsZsVI5NY-gF0iz4-pi5u1Qadiin4eE?purpose=fullsize",
+      "image": "images/seafood-14.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Filete Castero , PESCADOS Y MARISCOS  - La despensa  | El Yerro Menú",
+      "source": "https://elyerromenu.com/b/la-despensa/product/filete-castero-e",
+      "remoteImage": "https://images.openai.com/static-rsc-4/Y_klWCJbHrFsy4EpiaOaN_T_dUfN04myqa08RKblqYL_a4YBqNDIbXZIDz3GmmhI7HNzE-wONzZRgy2Rlypeqb7JBtmmJWPpr10R7Xxb0eZBUYX9Tt6tYr6PLXyyZuUXd60rsqCqrLMr39BeAiHSs5h5cK1v9k1fLBqYZ_mwRv5T7fydpK5In1VCM687ILlP?purpose=fullsize",
+      "image": "images/seafood-15.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Shellfish Bisque - Wright Brothers Home Delivery",
+      "source": "https://thewrightbrothers.co.uk/products/shellfish-bisque",
+      "remoteImage": "https://images.openai.com/static-rsc-4/JhKAia47_O0BpvaT3GTlbe6Jbn2d0U_IPa9r7yGDIl2lFBC9jhaFk1g7_CeEg9_ZiB9AjrMdg2OsEUEiTMEM1b-HBu09Pt0qbsxkW3btKCCcu1wM81lAMloewjHLagUZOqXsqd3WcIMhE4j_r8h65xZGqbWKUUNYFmYt98pAWtm1PbD7m9wh40-Qoyjpf-lM?purpose=fullsize",
+      "image": "images/seafood-16.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Scallops (Half Shell) 10kg\n – 818 Oceans' Harvest",
+      "source": "https://818ftphl.com/products/scallops-half-shell",
+      "remoteImage": "https://images.openai.com/static-rsc-4/olDlPJBIXvUXlIst7oRaRYyOxueETUFkItNTHtwVmO4YtM8gfSN1SFq_N-TXMYxnqlac9MWS7pGTlSU2TRs8QYz9mA8Nmq1lUzWfLdmHTgRvz0AgSIrsA7qBXntFgbbbwHWyD17h_UwkMz9ZOZ4l42I6kMmWfiCroGpP7g-t5mtRnUvM1j3f5m38HDdhXFJE?purpose=fullsize",
+      "image": "images/seafood-17.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "NaturaSì",
+      "source": "https://www.naturasi.it/prodotti/filetti-di-merluzzo-eglefino-surgelati-wild-ocean-18096",
+      "remoteImage": "https://images.openai.com/static-rsc-4/XhUEFa3XeQ33T6P1jn0ige9WtiGfXUahgIq7mbklIhqvWwIrysPUi27ptcOvYuUcSOBo-N0lNev60JG8s7wOPPMNO-Sb_0wqGp_acKSphbS9Z4xPFtmAlppvvx5kdNWxBQ3fT5CM6BSx28NXl7Yege1unBniRbJ8GxytpKtJdfT6msECsXDLfWStY_xaggH3?purpose=fullsize",
+      "image": "images/seafood-18.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "【🏷️ Fabricación Etiquetas para Productos Congelados: Duraderas y Resistentes al Frío】| Etimak",
+      "source": "https://www.etimak.net/Etiquetas-congelados.html",
+      "remoteImage": "https://images.openai.com/static-rsc-4/3dxdeEWzpEbra65hUd9lMVkO9EawxtJe7r3wyEFWRgm-T3mhnv97nMa1sziXIiIPRcnrBLAwaACfVBfdOHz0lfg5wUoJ3pqDL9aeGqWhObeMfLrFUTTAd_rGm5V3ePQawFtKrJ45AgVQa-Jo3cmVAqYqIDa76eLlJQ_ftCYHvunoKZ3kXGhfQkzxedpVH_Bh?purpose=fullsize",
+      "image": "images/seafood-19.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "セット商品 - 鮮度自慢！船凍天然エビ一筋30年 / パプアニューギニア海産【公式SHOP】",
+      "source": "https://pngebi.shop/?cbid=2972783&csid=0&mode=cate",
+      "remoteImage": "https://images.openai.com/static-rsc-4/mdJ02yDiL-WHKKqcPfDlZAD6nAita-n7JK-M5Va6lWy0klh5QoPcorL7Wsl0TTgykPWmarI32kgFH9qfLoFbpvMpklGHF697Kr9ZZkgkVQkxvypPqDwvTjHvRV_jduzNP5JvJS1zXqQCdO1gdwpqL0KniPJE5e5vLL_Bgx8NgV5CJVqY2hJw8flxw0BIV4jl?purpose=fullsize",
+      "image": "images/seafood-20.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "大きめ食べ応え重視 セット - 鮮度自慢！船凍天然エビ一筋30年 / パプアニューギニア海産【公式SHOP】",
+      "source": "https://pngebi.shop/?pid=189411055",
+      "remoteImage": "https://images.openai.com/static-rsc-4/9G6021FdNeeLxvImFhicv_yYff7lWDGIKJWVujkggIUyndYeLKATe7Bk7-BEAkHKbcptNAh6vqjQPqf9MXr4xQoh8hsGPwQQ8YUv3pRaVwN1z0DkRtZROUHjMBtMWc8ZaTuKwg370f9iJJ6k9ZL8J3fuqtU6J6VmazuTGnxaKSY6uw4G7JHgCl0lzzO8Rk3n?purpose=fullsize",
+      "image": "images/seafood-21.jpg",
+      "section": "inspiration"
+    },
+    {
+      "title": "Kvalitetsprodukter till bästa pris - KL Swedish Trading AB",
+      "source": "https://www.royalfoods.se/",
+      "remoteImage": "https://images.openai.com/static-rsc-4/sQpsQ-UU_dGEcsOzEUxvLfnXfF8H5JXU__UNOsbeUZMGHREjb0A_M7R5KF4dNu7EFvk-zKnDcXoPo0pNW4-z81vAZGVHdreTJwPA22ixcl9fE2WVIaskXXqHs1dWooVYLD7_viSfYHKvKD-avHfU-s2RMCSK-Fr46J85WESZhzTZraey9zWkakljttuOpjWI?purpose=fullsize",
+      "image": "images/seafood-22.jpg",
+      "section": "inspiration"
+    }
+  ],
+  "cans": []
+}
